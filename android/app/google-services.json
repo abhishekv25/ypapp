@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "259927052575",
+    "project_id": "ypclass-9cf2d",
+    "storage_bucket": "ypclass-9cf2d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:259927052575:android:e5ecf4617e7e8a72a8602a",
+        "android_client_info": {
+          "package_name": "com.example.ypgurukul"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBE2dhFZ0unP8YVxyRlwMqKtp-JNqfXx7g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
